@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="150" failures="54" errors="54" skipped="0">
+  <testsuite name="BackstopJS" tests="150" failures="54" errors="54" skipped="0">
+    <testcase classname="document" name=" ›› 001_home">
+      <failure message="Design deviation ›› 001_home (document) component"/>
+      <error message="Design deviation ›› 001_home (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 001_home">
+      <failure message="Design deviation ›› 001_home (document) component"/>
+      <error message="Design deviation ›› 001_home (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 001_home">
+      <failure message="Design deviation ›› 001_home (document) component"/>
+      <error message="Design deviation ›› 001_home (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators">
+      <failure message="Design deviation ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators (document) component"/>
+      <error message="Design deviation ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators">
+      <failure message="Design deviation ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators (document) component"/>
+      <error message="Design deviation ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators">
+      <failure message="Design deviation ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators (document) component"/>
+      <error message="Design deviation ›› 002_news_recently-released-business-model-innovation-nonprofit-consolidators (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile">
+      <failure message="Design deviation ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile (document) component"/>
+      <error message="Design deviation ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile">
+      <failure message="Design deviation ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile (document) component"/>
+      <error message="Design deviation ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile">
+      <failure message="Design deviation ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile (document) component"/>
+      <error message="Design deviation ›› 003_news_inperium-inc-ims-featured-march-26-2019-business-weekly-profile (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 004_news_introducing-alvarium-healthcare-inc">
+      <failure message="Design deviation ›› 004_news_introducing-alvarium-healthcare-inc (document) component"/>
+      <error message="Design deviation ›› 004_news_introducing-alvarium-healthcare-inc (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 004_news_introducing-alvarium-healthcare-inc"/>
+    <testcase classname="document" name=" ›› 004_news_introducing-alvarium-healthcare-inc"/>
+    <testcase classname="document" name=" ›› 005_news_introducing-south-jersey-behavioral-health-resources">
+      <failure message="Design deviation ›› 005_news_introducing-south-jersey-behavioral-health-resources (document) component"/>
+      <error message="Design deviation ›› 005_news_introducing-south-jersey-behavioral-health-resources (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 005_news_introducing-south-jersey-behavioral-health-resources"/>
+    <testcase classname="document" name=" ›› 005_news_introducing-south-jersey-behavioral-health-resources"/>
+    <testcase classname="document" name=" ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio">
+      <failure message="Design deviation ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio (document) component"/>
+      <error message="Design deviation ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio">
+      <failure message="Design deviation ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio (document) component"/>
+      <error message="Design deviation ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio">
+      <failure message="Design deviation ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio (document) component"/>
+      <error message="Design deviation ›› 006_news_ryan-smith-founder-ceo-interviewed-weeu-radio (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 007_news_introducing-wake-enterprises-inc"/>
+    <testcase classname="document" name=" ›› 007_news_introducing-wake-enterprises-inc"/>
+    <testcase classname="document" name=" ›› 007_news_introducing-wake-enterprises-inc"/>
+    <testcase classname="document" name=" ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing">
+      <failure message="Design deviation ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing (document) component"/>
+      <error message="Design deviation ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing">
+      <failure message="Design deviation ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing (document) component"/>
+      <error message="Design deviation ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing">
+      <failure message="Design deviation ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing (document) component"/>
+      <error message="Design deviation ›› 008_news_inperium-travels-south-participate-sponsor-wake-enterprises-golf-outing (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 009_news_affiliation-reading-specialists-educational-association"/>
+    <testcase classname="document" name=" ›› 009_news_affiliation-reading-specialists-educational-association"/>
+    <testcase classname="document" name=" ›› 009_news_affiliation-reading-specialists-educational-association"/>
+    <testcase classname="document" name=" ›› 010_news_we-acquired-youth-services-agency"/>
+    <testcase classname="document" name=" ›› 010_news_we-acquired-youth-services-agency"/>
+    <testcase classname="document" name=" ›› 010_news_we-acquired-youth-services-agency"/>
+    <testcase classname="document" name=" ›› 011_news_acquired-new-jersey-addictions-affiliate"/>
+    <testcase classname="document" name=" ›› 011_news_acquired-new-jersey-addictions-affiliate"/>
+    <testcase classname="document" name=" ›› 011_news_acquired-new-jersey-addictions-affiliate"/>
+    <testcase classname="document" name=" ›› 012_news_announcing-inperium-new-jersey-inc">
+      <failure message="Design deviation ›› 012_news_announcing-inperium-new-jersey-inc (document) component"/>
+      <error message="Design deviation ›› 012_news_announcing-inperium-new-jersey-inc (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 012_news_announcing-inperium-new-jersey-inc">
+      <failure message="Design deviation ›› 012_news_announcing-inperium-new-jersey-inc (document) component"/>
+      <error message="Design deviation ›› 012_news_announcing-inperium-new-jersey-inc (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 012_news_announcing-inperium-new-jersey-inc">
+      <failure message="Design deviation ›› 012_news_announcing-inperium-new-jersey-inc (document) component"/>
+      <error message="Design deviation ›› 012_news_announcing-inperium-new-jersey-inc (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 013_news_edison-courts-affiliates-inperium"/>
+    <testcase classname="document" name=" ›› 013_news_edison-courts-affiliates-inperium"/>
+    <testcase classname="document" name=" ›› 013_news_edison-courts-affiliates-inperium"/>
+    <testcase classname="document" name=" ›› 014_news_introducing-ocellus-tech-llc"/>
+    <testcase classname="document" name=" ›› 014_news_introducing-ocellus-tech-llc"/>
+    <testcase classname="document" name=" ›› 014_news_introducing-ocellus-tech-llc"/>
+    <testcase classname="document" name=" ›› 015_news_inperium-successfully-closes-37mm-financing-under-newly-created-master-trust-indenture"/>
+    <testcase classname="document" name=" ›› 015_news_inperium-successfully-closes-37mm-financing-under-newly-created-master-trust-indenture"/>
+    <testcase classname="document" name=" ›› 015_news_inperium-successfully-closes-37mm-financing-under-newly-created-master-trust-indenture"/>
+    <testcase classname="document" name=" ›› 016_news_introducing-advancing-opportunities-inc"/>
+    <testcase classname="document" name=" ›› 016_news_introducing-advancing-opportunities-inc"/>
+    <testcase classname="document" name=" ›› 016_news_introducing-advancing-opportunities-inc"/>
+    <testcase classname="document" name=" ›› 017_news_seashore-family-services-new-jersey-merges-iron-recovery-wellness-center-inc"/>
+    <testcase classname="document" name=" ›› 017_news_seashore-family-services-new-jersey-merges-iron-recovery-wellness-center-inc"/>
+    <testcase classname="document" name=" ›› 017_news_seashore-family-services-new-jersey-merges-iron-recovery-wellness-center-inc"/>
+    <testcase classname="document" name=" ›› 018_news_conexio-care-inc-acquires-connections-community-support-programs-inc"/>
+    <testcase classname="document" name=" ›› 018_news_conexio-care-inc-acquires-connections-community-support-programs-inc"/>
+    <testcase classname="document" name=" ›› 018_news_conexio-care-inc-acquires-connections-community-support-programs-inc"/>
+    <testcase classname="document" name=" ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game">
+      <failure message="Design deviation ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game (document) component"/>
+      <error message="Design deviation ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game">
+      <failure message="Design deviation ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game (document) component"/>
+      <error message="Design deviation ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game">
+      <failure message="Design deviation ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game (document) component"/>
+      <error message="Design deviation ›› 019_news_inperium-timmy-brown-take-part-pittsburgh-pirates-game (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 020_news_abraxas-youth-and-family-services-has-entered-definitive-affiliation-agreement-inperium"/>
+    <testcase classname="document" name=" ›› 020_news_abraxas-youth-and-family-services-has-entered-definitive-affiliation-agreement-inperium"/>
+    <testcase classname="document" name=" ›› 020_news_abraxas-youth-and-family-services-has-entered-definitive-affiliation-agreement-inperium"/>
+    <testcase classname="document" name=" ›› 021_news_inperium-has-entered-binding-letter-intent-shelby-residential-and-vocational-services"/>
+    <testcase classname="document" name=" ›› 021_news_inperium-has-entered-binding-letter-intent-shelby-residential-and-vocational-services"/>
+    <testcase classname="document" name=" ›› 021_news_inperium-has-entered-binding-letter-intent-shelby-residential-and-vocational-services"/>
+    <testcase classname="document" name=" ›› 022_news_shannon-durbin-mba-hired-executive-vice-president-inperium-mid-south"/>
+    <testcase classname="document" name=" ›› 022_news_shannon-durbin-mba-hired-executive-vice-president-inperium-mid-south"/>
+    <testcase classname="document" name=" ›› 022_news_shannon-durbin-mba-hired-executive-vice-president-inperium-mid-south"/>
+    <testcase classname="document" name=" ›› 023_news_becky-harding-hired-director-operations-and-business-development-mid-south-inperium-inc"/>
+    <testcase classname="document" name=" ›› 023_news_becky-harding-hired-director-operations-and-business-development-mid-south-inperium-inc"/>
+    <testcase classname="document" name=" ›› 023_news_becky-harding-hired-director-operations-and-business-development-mid-south-inperium-inc"/>
+    <testcase classname="document" name=" ›› 024_news_michael-c-herr-hired-executive-vice-president-and-chief-insurance-and-risk-officer"/>
+    <testcase classname="document" name=" ›› 024_news_michael-c-herr-hired-executive-vice-president-and-chief-insurance-and-risk-officer"/>
+    <testcase classname="document" name=" ›› 024_news_michael-c-herr-hired-executive-vice-president-and-chief-insurance-and-risk-officer"/>
+    <testcase classname="document" name=" ›› 025_news_george-contos-hired-ceo-inperium-ny-and-chief-strategy-legal-officer-inperium"/>
+    <testcase classname="document" name=" ›› 025_news_george-contos-hired-ceo-inperium-ny-and-chief-strategy-legal-officer-inperium"/>
+    <testcase classname="document" name=" ›› 025_news_george-contos-hired-ceo-inperium-ny-and-chief-strategy-legal-officer-inperium"/>
+    <testcase classname="document" name=" ›› 026_news_jon-swatsburg-abraxas-president-ceo-announces-his-departure"/>
+    <testcase classname="document" name=" ›› 026_news_jon-swatsburg-abraxas-president-ceo-announces-his-departure"/>
+    <testcase classname="document" name=" ›› 026_news_jon-swatsburg-abraxas-president-ceo-announces-his-departure"/>
+    <testcase classname="document" name=" ›› 027_news_john-r-loyack-appointed-senior-executive-vice-president-and-chief-consultative-officer"/>
+    <testcase classname="document" name=" ›› 027_news_john-r-loyack-appointed-senior-executive-vice-president-and-chief-consultative-officer"/>
+    <testcase classname="document" name=" ›› 027_news_john-r-loyack-appointed-senior-executive-vice-president-and-chief-consultative-officer"/>
+    <testcase classname="document" name=" ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase">
+      <failure message="Design deviation ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase (document) component"/>
+      <error message="Design deviation ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase">
+      <failure message="Design deviation ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase (document) component"/>
+      <error message="Design deviation ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase">
+      <failure message="Design deviation ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase (document) component"/>
+      <error message="Design deviation ›› 028_news_inperium-announces-financing-keybank-and-jpmorgan-chase (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 029_news_inperium-and-resources-human-development-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 029_news_inperium-and-resources-human-development-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 029_news_inperium-and-resources-human-development-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 030_news_inperium-and-trinity-youth-services-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 030_news_inperium-and-trinity-youth-services-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 030_news_inperium-and-trinity-youth-services-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 031_news_inperium-and-popcorn-people-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 031_news_inperium-and-popcorn-people-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 031_news_inperium-and-popcorn-people-announce-affiliation"/>
+    <testcase classname="document" name=" ›› 032_news_inperium-inc-announces-closing-rhd-affiliation"/>
+    <testcase classname="document" name=" ›› 032_news_inperium-inc-announces-closing-rhd-affiliation"/>
+    <testcase classname="document" name=" ›› 032_news_inperium-inc-announces-closing-rhd-affiliation"/>
+    <testcase classname="document" name=" ›› 033_news_inperium-inc-closes-175000000-tax-exempt-bond-issue"/>
+    <testcase classname="document" name=" ›› 033_news_inperium-inc-closes-175000000-tax-exempt-bond-issue"/>
+    <testcase classname="document" name=" ›› 033_news_inperium-inc-closes-175000000-tax-exempt-bond-issue"/>
+    <testcase classname="document" name=" ›› 034_news_inperium-inc-announces-appointment-elise-tretola"/>
+    <testcase classname="document" name=" ›› 034_news_inperium-inc-announces-appointment-elise-tretola"/>
+    <testcase classname="document" name=" ›› 034_news_inperium-inc-announces-appointment-elise-tretola"/>
+    <testcase classname="document" name=" ›› 035_news_inperium-inc-and-holly-hill-childrens-home-inc-holly-hill-have-agreed-affiliate"/>
+    <testcase classname="document" name=" ›› 035_news_inperium-inc-and-holly-hill-childrens-home-inc-holly-hill-have-agreed-affiliate"/>
+    <testcase classname="document" name=" ›› 035_news_inperium-inc-and-holly-hill-childrens-home-inc-holly-hill-have-agreed-affiliate"/>
+    <testcase classname="document" name=" ›› 036_news_gerald-archibald-will-be-stepping-down-his-role">
+      <failure message="Design deviation ›› 036_news_gerald-archibald-will-be-stepping-down-his-role (document) component"/>
+      <error message="Design deviation ›› 036_news_gerald-archibald-will-be-stepping-down-his-role (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 036_news_gerald-archibald-will-be-stepping-down-his-role">
+      <failure message="Design deviation ›› 036_news_gerald-archibald-will-be-stepping-down-his-role (document) component"/>
+      <error message="Design deviation ›› 036_news_gerald-archibald-will-be-stepping-down-his-role (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 036_news_gerald-archibald-will-be-stepping-down-his-role">
+      <failure message="Design deviation ›› 036_news_gerald-archibald-will-be-stepping-down-his-role (document) component"/>
+      <error message="Design deviation ›› 036_news_gerald-archibald-will-be-stepping-down-his-role (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 037_news_theo-rallis-appointed-senior-executive-vice-president-and-chief-financial-officer"/>
+    <testcase classname="document" name=" ›› 037_news_theo-rallis-appointed-senior-executive-vice-president-and-chief-financial-officer"/>
+    <testcase classname="document" name=" ›› 037_news_theo-rallis-appointed-senior-executive-vice-president-and-chief-financial-officer"/>
+    <testcase classname="document" name=" ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership">
+      <failure message="Design deviation ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership (document) component"/>
+      <error message="Design deviation ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership">
+      <failure message="Design deviation ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership (document) component"/>
+      <error message="Design deviation ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership">
+      <failure message="Design deviation ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership (document) component"/>
+      <error message="Design deviation ›› 038_news_inperium-inc-and-angler-west-consultants-inc-end-10-year-partnership (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 039_news_stronger-future-together-how-affiliation-inperium-improves-lives">
+      <failure message="Design deviation ›› 039_news_stronger-future-together-how-affiliation-inperium-improves-lives (document) component"/>
+      <error message="Design deviation ›› 039_news_stronger-future-together-how-affiliation-inperium-improves-lives (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 039_news_stronger-future-together-how-affiliation-inperium-improves-lives"/>
+    <testcase classname="document" name=" ›› 039_news_stronger-future-together-how-affiliation-inperium-improves-lives"/>
+    <testcase classname="document" name=" ›› 040_news_understanding-affiliation-inperium-agreements-empower">
+      <failure message="Design deviation ›› 040_news_understanding-affiliation-inperium-agreements-empower (document) component"/>
+      <error message="Design deviation ›› 040_news_understanding-affiliation-inperium-agreements-empower (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 040_news_understanding-affiliation-inperium-agreements-empower"/>
+    <testcase classname="document" name=" ›› 040_news_understanding-affiliation-inperium-agreements-empower"/>
+    <testcase classname="document" name=" ›› 041_news_financial-advantages-affiliation-inperium">
+      <failure message="Design deviation ›› 041_news_financial-advantages-affiliation-inperium (document) component"/>
+      <error message="Design deviation ›› 041_news_financial-advantages-affiliation-inperium (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 041_news_financial-advantages-affiliation-inperium"/>
+    <testcase classname="document" name=" ›› 041_news_financial-advantages-affiliation-inperium"/>
+    <testcase classname="document" name=" ›› 042_news_children-and-family-services-corp-joins-inperium-network"/>
+    <testcase classname="document" name=" ›› 042_news_children-and-family-services-corp-joins-inperium-network"/>
+    <testcase classname="document" name=" ›› 042_news_children-and-family-services-corp-joins-inperium-network"/>
+    <testcase classname="document" name=" ›› 043_node_1">
+      <failure message="Design deviation ›› 043_node_1 (document) component"/>
+      <error message="Design deviation ›› 043_node_1 (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 043_node_1">
+      <failure message="Design deviation ›› 043_node_1 (document) component"/>
+      <error message="Design deviation ›› 043_node_1 (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 043_node_1">
+      <failure message="Design deviation ›› 043_node_1 (document) component"/>
+      <error message="Design deviation ›› 043_node_1 (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 044_news">
+      <failure message="Design deviation ›› 044_news (document) component"/>
+      <error message="Design deviation ›› 044_news (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 044_news">
+      <failure message="Design deviation ›› 044_news (document) component"/>
+      <error message="Design deviation ›› 044_news (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 044_news">
+      <failure message="Design deviation ›› 044_news (document) component"/>
+      <error message="Design deviation ›› 044_news (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 045_contact-us"/>
+    <testcase classname="document" name=" ›› 045_contact-us"/>
+    <testcase classname="document" name=" ›› 045_contact-us"/>
+    <testcase classname="document" name=" ›› 046_about">
+      <failure message="Design deviation ›› 046_about (document) component"/>
+      <error message="Design deviation ›› 046_about (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 046_about"/>
+    <testcase classname="document" name=" ›› 046_about"/>
+    <testcase classname="document" name=" ›› 047_leadership">
+      <failure message="Design deviation ›› 047_leadership (document) component"/>
+      <error message="Design deviation ›› 047_leadership (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 047_leadership">
+      <failure message="Design deviation ›› 047_leadership (document) component"/>
+      <error message="Design deviation ›› 047_leadership (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 047_leadership">
+      <failure message="Design deviation ›› 047_leadership (document) component"/>
+      <error message="Design deviation ›› 047_leadership (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 048_financials-impact">
+      <failure message="Design deviation ›› 048_financials-impact (document) component"/>
+      <error message="Design deviation ›› 048_financials-impact (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 048_financials-impact">
+      <failure message="Design deviation ›› 048_financials-impact (document) component"/>
+      <error message="Design deviation ›› 048_financials-impact (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 048_financials-impact">
+      <failure message="Design deviation ›› 048_financials-impact (document) component"/>
+      <error message="Design deviation ›› 048_financials-impact (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 049_business-model">
+      <failure message="Design deviation ›› 049_business-model (document) component"/>
+      <error message="Design deviation ›› 049_business-model (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 049_business-model">
+      <failure message="Design deviation ›› 049_business-model (document) component"/>
+      <error message="Design deviation ›› 049_business-model (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 049_business-model">
+      <failure message="Design deviation ›› 049_business-model (document) component"/>
+      <error message="Design deviation ›› 049_business-model (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 050_partnership-structures">
+      <failure message="Design deviation ›› 050_partnership-structures (document) component"/>
+      <error message="Design deviation ›› 050_partnership-structures (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 050_partnership-structures">
+      <failure message="Design deviation ›› 050_partnership-structures (document) component"/>
+      <error message="Design deviation ›› 050_partnership-structures (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› 050_partnership-structures">
+      <failure message="Design deviation ›› 050_partnership-structures (document) component"/>
+      <error message="Design deviation ›› 050_partnership-structures (document) component"/>
+    </testcase>
+  </testsuite>
+</testsuites>
