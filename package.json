@@ -1,0 +1,13 @@
+{
+  "name": "wvi-solr-preprod-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "headed": "playwright test --headed --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.46.0"
+  }
+}
